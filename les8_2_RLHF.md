@@ -88,7 +88,7 @@ When approaching RLHF somewhat more theoretically, we get:
 
 - An agent (LLM) learns to solve a task by interacting with an environment (environment: here, the reward model). 
 - This agent (LLM) performs actions on the environment (action: the LLM generates tokens).
-- As a result, it changes the state of the environment and recieves a reward that helps it to learn the rules of the environment. By repeating this cycle, the model learns.
+- As a result, it changes the state of the environment and receives a reward that helps it to learn the rules of the environment. By repeating this cycle, the model learns.
 
 It differs from supervised learning, because there is no supervision. The agent learns by interacting with the environment, exploring a list of actions and then adjusting it's path.
 
@@ -97,7 +97,7 @@ The agents learn understanding of how rewarding each possible action is, given t
 Thus, in this scenario, 
 - The policy is the base LLM that we want to tune.
 - The current state is whatever is in de context. A prompt, a generated text up until this point.
-- Actions are generating tokens. Each time an LLM generates a completion, it recieves a reward from the reward model, indicating how aligned that generated text is.
+- Actions are generating tokens. Each time an LLM generates a completion, it receives a reward from the reward model, indicating how aligned that generated text is.
 - Learning the policy that maximizes the reward leads to a LM that produces completions that high score from the reward model.
 
 ![les7_RLHF_2](img/les7_RLHF_2.png)
