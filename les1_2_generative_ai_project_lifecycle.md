@@ -13,7 +13,7 @@ Het echt specifiek zijn over wat je nodig hebt dat je model doet, kan je tijd be
 links: \
 https://platform.openai.com/docs/models \
 https://huggingface.co/docs/hub/model-cards \
-https://github.com/cheahjs/free-llm-api-resources
+https://github.com/mnfst/awesome-free-llm-apis
 
 ## Select
 Zodra je tevreden bent en je de modelvereisten genoeg hebt afgebakend om te beginnen met ontwikkelen, is je eerste beslissing of je je eigen model vanaf nul wilt trainen of met een bestaand basismodel wilt werken. Over het algemeen begin je met een bestaand model, hoewel er enkele gevallen zijn waarin je het nodig kunt vinden om een model vanaf nul te trainen.
